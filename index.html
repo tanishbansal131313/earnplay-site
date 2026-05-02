@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EarnPlay - Win Real Money</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #020617;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* 🔥 Animated Background */
+    body::before {
+      content: "";
+      position: fixed;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, #7c3aed33, transparent);
+      animation: moveBg 10s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes moveBg {
+      0% { transform: translate(0,0); }
+      50% { transform: translate(-20%, -20%); }
+      100% { transform: translate(0,0); }
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      background: linear-gradient(45deg,#7c3aed,#22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 16px 40px;
+      background: #22c55e;
+      border-radius: 50px;
+      font-size: 18px;
+      text-decoration: none;
+      color: white;
+      display: inline-block;
+      box-shadow: 0 0 20px #22c55e;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+
+    /* STATS */
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      padding: 30px;
+    }
+
+    .stat h2 {
+      color: #22d3ee;
+    }
+
+    /* FEATURES */
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      gap: 15px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* 🔥 FLOATING POPUP */
+    .popup {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: #111827;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      animation: slideIn 5s infinite;
+    }
+
+    @keyframes slideIn {
+      0% { opacity: 0; transform: translateY(50px); }
+      20% { opacity: 1; transform: translateY(0); }
+      80% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(50px); }
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>🎮 Play & Earn Real Money 💸</h1>
+    <p>India’s fastest growing earning app 🚀</p>
+
+    <a href="https://your-apk-link.com/app.apk" class="btn">
+      ⬇ Download Now
+    </a>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat">
+      <h2>100K+</h2>
+      <p>Users</p>
+    </div>
+    <div class="stat">
+      <h2>₹25L+</h2>
+      <p>Paid</p>
+    </div>
+    <div class="stat">
+      <h2>4.9★</h2>
+      <p>Rating</p>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section">
+    <h2>Why EarnPlay?</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎮 Play Games</h3>
+        <p>Fun & addictive gameplay</p>
+      </div>
+
+      <div class="card">
+        <h3>💰 Earn Coins</h3>
+        <p>Watch ads and earn instantly</p>
+      </div>
+
+      <div class="card">
+        <h3>⚡ Fast Withdraw</h3>
+        <p>Quick & secure payments</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW -->
+  <div class="section">
+    <h2>How It Works</h2>
+
+    <div class="grid">
+      <div class="card">1️⃣ Download</div>
+      <div class="card">2️⃣ Play</div>
+      <div class="card">3️⃣ Earn</div>
+    </div>
+  </div>
+
+  <!-- FINAL CTA -->
+  <div class="section">
+    <h2>Start Earning Today 🚀</h2>
+
+    <a href="https://your-apk-link.com/app.apk" class="btn">
+      ⬇ Install Now
+    </a>
+  </div>
+
+  <!-- 🔥 FAKE LIVE POPUP -->
+  <div class="popup">
+    🔥 Rahul just earned ₹50
+  </div>
+
+  <footer>
+    © 2026 TB Studios
+  </footer>
+
+</body>
+</html>
